@@ -1,0 +1,26 @@
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+instance/
+*.db
+*.sqlite3
+
+# Node & frontend build
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

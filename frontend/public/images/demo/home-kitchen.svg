@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#fffbeb"/>
+  <path d="M180 215 L300 115 L420 215 V310 H180 Z" fill="#d97706" opacity="0.18" stroke="#d97706" stroke-width="4"/>
+  <rect x="265" y="230" width="70" height="80" rx="6" fill="#d97706"/>
+  <text x="300" y="370" font-family="system-ui, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#78350f">Home &amp; Kitchen</text>
+</svg>
